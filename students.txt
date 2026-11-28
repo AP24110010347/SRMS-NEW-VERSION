@@ -1,0 +1,4 @@
+347|Nagavardhan Thoka|20|Male|nagavardhan_thoka@srmap.edu.in|6302976474|CSE|Advance Java|10|12|360000.0|360000.0|Advance Java:90.0;Operating System:89.0;Machine Learning:92.0;Gen Ai:95.0
+236|Chdvi kilaru|19|Male|chidvi_kilaru@srmap.edu.in|9874697883|CSE|Advance Java|11|13|360000.0|360000.0|Machine Learning:90.0;Operating System:90.0;Advance Java:89.0;Gen Ai:96.0
+364|Hemanth Sai|20|Male|hemanth_k@srmap.edu.in|655473893|CSE|Advance Java|10|13|360000.0|360000.0|Machine Learning:89.0
+833|Ch.Sujan|20|Male|sujan_ch@srmap.edu.in|9701878344|CSE|Advance Java|1|1|360000.0|360000.0|

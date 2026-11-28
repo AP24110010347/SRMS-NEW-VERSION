@@ -1,0 +1,60 @@
+SMART STUDENT MANAGEMENT SYSTEM - STUDENT REPORT
+Generated: Wed Nov 25 21:14:44 IST 2026
+Total students: 4
+
+----------------------------------------
+STUDENT ACADEMIC REPORT
+Roll number: 347
+Name: Nagavardhan Thoka
+Email: nagavardhan_thoka@srmap.edu.in
+Department: CSE
+Course: Advance Java
+Attendance: 83.33% (10/12)
+Total fee: 360000.00 | Paid: 360000.00 | Pending: 0.00
+Subject marks:
+  Advance Java: 90.00 (A+)
+  Operating System: 89.00 (A)
+  Machine Learning: 92.00 (A+)
+  Gen Ai: 95.00 (A+)
+Average: 91.50% | Overall grade: A+
+
+----------------------------------------
+STUDENT ACADEMIC REPORT
+Roll number: 236
+Name: Chdvi kilaru
+Email: chidvi_kilaru@srmap.edu.in
+Department: CSE
+Course: Advance Java
+Attendance: 84.62% (11/13)
+Total fee: 360000.00 | Paid: 360000.00 | Pending: 0.00
+Subject marks:
+  Machine Learning: 90.00 (A+)
+  Operating System: 90.00 (A+)
+  Advance Java: 89.00 (A)
+  Gen Ai: 96.00 (A+)
+Average: 91.25% | Overall grade: A+
+
+----------------------------------------
+STUDENT ACADEMIC REPORT
+Roll number: 364
+Name: Hemanth Sai
+Email: hemanth_k@srmap.edu.in
+Department: CSE
+Course: Advance Java
+Attendance: 76.92% (10/13)
+Total fee: 360000.00 | Paid: 360000.00 | Pending: 0.00
+Subject marks:
+  Machine Learning: 89.00 (A)
+Average: 89.00% | Overall grade: A
+
+----------------------------------------
+STUDENT ACADEMIC REPORT
+Roll number: 833
+Name: Ch.Sujan
+Email: sujan_ch@srmap.edu.in
+Department: CSE
+Course: Advance Java
+Attendance: 0.00% (0/0)
+Total fee: 360000.00 | Paid: 360000.00 | Pending: 0.00
+Subject marks:
+No marks entered.

@@ -1,0 +1,4 @@
+cse 309|Advance Java|CSE
+cse 302|Operating System|CSE
+cse 303|Machine Learning|CSE
+sec 302|Gen Ai|CSE
